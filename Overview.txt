@@ -1,0 +1,23 @@
+PROJECT OVERVIEW: GamePortal Hub - Static Front-End Clone
+
+1. PROJECT SUMMARY
+The objective is to build a high-performance, visually stunning static website dedicated to online gaming. This project specifically requires creating a high-fidelity front-end clone of the "Addicting Games" portal based on provided reference screenshots. The site will be built using HTML, CSS, and Vanilla JavaScript without any backend database or server-side processing.
+
+2. KEY FEATURES TO DEVELOP
+- Top Header & Global Search: Persistent navigation with search and "Sign In" button.
+- Left Sidebar Navigation: Persistent menu with game category links and icons.
+- Hero Game Carousel & Indie Spotlight: Prominent banners for featured games.
+- Categorized Game Rows: Horizontally scrolling grids for "Daily Games", "New Games", and "Classic Games".
+- Login Modal UI: HTML/CSS overlay for authentication (backend logic is out of scope).
+- SEO & Information Footer: Comprehensive footer matching the reference design.
+
+3. TECHNICAL SCOPE
+- The deliverable is a static site (HTML/CSS/JS).
+- No backend logic, database connections, or server-side rendering.
+- Must achieve 90+ scores on Google Lighthouse for Performance, Accessibility, Best Practices, and SEO.
+- Visual fidelity must be a near-exact match (95%+) to the provided screenshot references.
+
+4. DELIVERABLES
+- A ZIP archive containing the website source code (index.html, /css, /js, /assets).
+- A Google Lighthouse Performance Report (PDF/JSON).
+- A Deployment & QA Note (Markdown) explaining how to host the site and update content.

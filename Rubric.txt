@@ -1,0 +1,45 @@
+1. ZIP archive is the only delivery format.
+2. ZIP filename is exactly GamePortal_Website_Code_v1.zip.
+3. Lighthouse report filename is GamePortal_Lighthouse_Report_v1.pdf or .json.
+4. Deployment note filename is GamePortal_Deployment_Note_v1.md.
+5. Root directory contains index.html.
+6. Deployment Note contains a Summary section.
+7. Deployment Note contains Deployment Instructions.
+8. Deployment Note contains a Content Update Guide.
+9. Deployment Note contains a Flagged Deviations Log.
+10. Layout achieves 95%+ visual match to reference screenshots.
+11. Site colors strictly match reference screenshots.
+12. Typography strictly matches reference screenshots.
+13. Element spacing strictly matches reference screenshots.
+14. Top header is fixed at viewport top.
+15. Top header contains a search input field.
+16. Top header contains a Sign In button.
+17. Sign In button opens Login Modal.
+18. Left sidebar persists alongside main content.
+19. Left sidebar features custom category icons.
+20. Hero Carousel displays featured games.
+21. Indie Spotlight banner matches reference position.
+22. Game rows support horizontal scrolling.
+23. Game thumbnails display correct aspect ratios.
+24. Login Modal uses a dark theme.
+25. Login Modal blocks background interaction.
+26. Login Modal contains a Username input.
+27. Login Modal contains a Password input.
+28. Footer visual design matches references.
+29. Footer contains SEO text blocks.
+30. Footer contains all required functional links.
+31. CSS layout utilizes Flexbox or Grid.
+32. Layout is mobile-responsive.
+33. Sidebar collapses to toggle menu on mobile.
+34. index.html utilizes semantic HTML5 tags.
+35. Vanilla JS drives all client interactions.
+36. index.html includes a <title> tag.
+37. index.html includes a meta description tag.
+38. Browser console shows zero JS errors on load.
+39. Lighthouse Performance score is 90+.
+40. Lighthouse Accessibility score is 90+.
+41. Lighthouse Best Practices score is 90+.
+42. Lighthouse SEO score is 90+.
+43. Core Web Vitals LCP is under 2.5s.
+44. Image assets are compressed (e.g., WebP).
+45. Codebase contains zero placeholder text.

@@ -1,0 +1,35 @@
+SCOPE OF WORK (SOW) - GamePortal Hub (Static Front-End Clone)
+
+1. PROJECT OBJECTIVE
+To develop a high-performance, responsive static website that serves as an exact front-end UI clone of the provided "Addicting Games" layout screenshots.
+
+2. IN SCOPE (What must be delivered)
+- Complete HTML5, CSS3, and Vanilla JavaScript implementation of the layout.
+- Development of the Homepage/Portal UI components:
+  - Top Header with functional global search UI and Login trigger.
+  - Left Sidebar Navigation containing category links and icons.
+  - Hero Game Carousel and "Indie Spotlight" banner.
+  - Horizontal scrolling grids/rows for "Daily Games", "New Games", and "Classic Games".
+  - Login Modal UI overlay (HTML/CSS only).
+  - SEO-rich Information Footer with social/legal links.
+- Client-side interactions using Vanilla JS:
+  - Toggling the Login Modal.
+  - Horizontal scrolling functionality for game carousels.
+  - Mobile responsive layouts (collapsible sidebar via hamburger menu).
+- Asset Optimization: Compressing all image assets (WebP) and implementing lazy loading.
+- High-fidelity visual replication (95%+ match) of the provided reference screenshots.
+- Achieving Google Lighthouse scores of 90+ for Performance, Accessibility, Best Practices, and SEO.
+
+3. OUT OF SCOPE (What is not required)
+- Backend Server Development (Node.js, PHP, Python, etc.).
+- Database Integration (SQL/NoSQL) or live data fetching.
+- User Authentication backend logic (session management, user creation, OAuth).
+- Real-time features (e.g., live multiplayer, active Twitch view counts).
+- E-commerce functionality or payment gateways.
+- Server-side rendering (SSR) frameworks.
+- Additional internal pages (e.g., actual playable game pages, functional news blog). The scope is limited strictly to the portal layout UI elements depicted in the screenshots.
+
+4. DELIVERABLES
+- Source Code: A single ZIP archive containing `index.html` and the structured `/css`, `/js`, and `/assets` directories.
+- QA Documentation: A PDF/JSON Lighthouse Performance Report.
+- Project Documentation: A Markdown Deployment & QA note explaining hosting instructions and content updates.
